@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.1.3] - 2026-12-02
+### Changed
+- Updated addon interface metadata to Retail 12.1.7 (`## Interface: 120107`). Checked the APIs, events and enums the addon uses against the 12.1.7 client; none were removed or changed. No behavior changes.
+
 ## [2.1.2] - 2026-10-25
 
 ### Fixed
